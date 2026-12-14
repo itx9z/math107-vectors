@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.pdf
+*.zip
+*.log
+*.local
+.env*
+.DS_Store
+coverage/
